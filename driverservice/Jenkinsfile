@@ -63,7 +63,7 @@ pipeline {
                                 sh '''
                                     AWS_REGION="ap-south-2"
                                     AWS_ACCOUNT_ID="115628507548"
-                                    ECR_REPOSITORY="ridehub-app-deploy-admin"
+                                    ECR_REPOSITORY="ridehub-app-deploy-driver-service"
 
                                     ECR_REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
 
@@ -114,13 +114,13 @@ pipeline {
                             sh '''
                                 AWS_REGION="ap-south-2"
                                 AWS_ACCOUNT_ID="115628507548"
-                                ECR_REPOSITORY="ridehub-app-deploy-admin"
+                                ECR_REPOSITORY="ridehub-app-deploy-driver-service"
                                 ECR_REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
                                 ECR_IMAGE="$ECR_REGISTRY/$ECR_REPOSITORY:ridehub-driver-service-$BUILD_NUMBER"
 
                                 # NOTE: EC2 public DNS/IP changes on stop/start unless an Elastic IP is attached.
                                 # If the instance is ever stopped and restarted, update this value again.
-                                EC2_HOST="ec2-user@ec2-98-130-46-177.ap-south-2.compute.amazonaws.com"
+                                EC2_HOST="ec2-user@ec2-40-192-66-77.ap-south-2.compute.amazonaws.com"
 
                                 CONTAINER_NAME="ridehub-driver-service"
                                 CONTAINER_PORT="8083"
