@@ -121,7 +121,6 @@ pipeline {
                                 # NOTE: EC2 public DNS/IP changes on stop/start unless an Elastic IP is attached.
                                 # If the instance is ever stopped and restarted, update this value again.
                                 EC2_HOST="ec2-user@ec2-18-60-58-161.ap-south-2.compute.amazonaws.com"
-`
                                 CONTAINER_NAME="ridehub-driver-service"
                                 CONTAINER_PORT="8083"
 
