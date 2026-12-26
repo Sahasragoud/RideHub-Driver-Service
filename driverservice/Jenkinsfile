@@ -63,7 +63,7 @@ pipeline {
                                 sh '''
                                     AWS_REGION="ap-south-2"
                                     AWS_ACCOUNT_ID="115628507548"
-                                    ECR_REPOSITORY="ridehub-app-deploy-driver-service"
+                                    ECR_REPOSITORY="ridehub-driver-service"
 
                                     ECR_REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
 
